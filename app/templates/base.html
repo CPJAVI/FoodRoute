@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodRoute</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+
+    <!-- Estilos para autocompletado -->
+    <style>
+        #suggestions {
+            position: absolute;
+            background-color: white;
+            border: 1px solid #ccc;
+            z-index: 1000;
+            width: 100%;
+        }
+
+        #suggestions div:hover {
+            background-color: #f0f0f0;
+        }
+
+        /* Estilo para el encabezado */
+        header {
+            background-color: red; /* Fondo rojo */
+            padding: 20px 0;
+            color: white;
+            text-align: center; /* Centra todo el contenido */
+        }
+
+        /* Alineación horizontal de los elementos en el header */
+        .header-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-container h1 {
+            margin: 0;
+            font-size: 3em; /* Tamaño grande para "FOOD" y "ROUTE" */
+        }
+
+        .header-container img {
+            height: 80px; /* Ajuste del tamaño del logo */
+            cursor: pointer; /* Aparece como un puntero cuando se pasa el mouse */
+        }
+
+        /* Subtítulo debajo de "FOOD" */
+        .subtitle {
+            font-size: 1.5em;
+            font-weight: lighter;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>FOOD</h1>
+            <!-- El logo ahora está envuelto en un enlace para redirigir a la página de inicio -->
+            <a href="{{ url_for('home') }}">
+                <img src="{{ url_for('static', filename='assets/logo.jpg') }}" alt="Logo de FoodRoute">
+            </a>
+            <h1>ROUTE</h1>
+        </div>
+        <p class="subtitle">Grandes delicias al alcance de la mano</p>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>&copy; 2025 FoodRoute</p>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+    <!-- JS para autocompletar municipio -->
+    <script>
+        let selectedCoords = null;
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const municipioInput = document.getElementById('municipio');
+            const suggestionsBox = document.getElementById('suggestions');
+
+            if (municipioInput) {
+                municipioInput.addEventListener('input', async function () {
+                    const query = this.value;
+                    if (!query || query.length < 3) {
+                        suggestionsBox.style.display = 'none';
+                        return;
+                    }
+
+                    const response = await fetch(`https://nominatim.openstreetmap.org/search?city=${encodeURIComponent(query)}&country=Spain&format=json`);
+                    const data = await response.json();
+
+                    suggestionsBox.innerHTML = '';
+                    data.forEach(place => {
+                        const div = document.createElement('div');
+                        div.textContent = place.display_name;
+                        div.style.padding = '5px';
+                        div.style.cursor = 'pointer';
+                        div.onclick = () => {
+                            municipioInput.value = place.display_name;
+                            selectedCoords = [parseFloat(place.lat), parseFloat(place.lon)];
+                            suggestionsBox.style.display = 'none';
+                        };
+                        suggestionsBox.appendChild(div);
+                    });
+
+                    suggestionsBox.style.display = 'block';
+                });
+            }
+
+            window.prepareLocation = function () {
+                if (selectedCoords) {
+                    document.getElementById('user_location').value = JSON.stringify(selectedCoords);
+                }
+                return true;
+            };
+        });
+    </script>
+
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>

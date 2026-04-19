@@ -1,0 +1,1 @@
+console.log("FoodRoute app loaded.");

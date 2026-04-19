@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="display: flex; flex-direction: column; gap: 20px;">
+    <div>
+        <h2>{{ restaurante['nombre'] }}</h2>
+        <p><strong>Dirección:</strong> {{ restaurante['direccion'] }}</p>
+        <p><strong>Descripción:</strong> {{ restaurante['descripcion'] }}</p>
+    </div>
+
+    <h3>Menú</h3>
+    {% if menu %}
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; width: 100%;">
+        {% for item in menu %}
+        <div style="border: 1px solid #ccc; border-radius: 8px; padding: 16px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); text-align: center;">
+            <h4>{{ item['plato']['nombre'] }}</h4>
+            <p>{{ item['plato']['descripcion'] }}</p>
+            <p><strong>Precio:</strong> ${{ item['precio'] }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+        <p>Este restaurante no tiene platos disponibles.</p>
+    {% endif %}
+
+    <div id="map" style="height: 400px; margin-top: 20px;"></div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const locationData = {{ restaurante.location | tojson | safe }};
+        
+        if (Array.isArray(locationData) && locationData.length === 2) {
+            const map = L.map('map').setView(locationData, 13);
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19,
+                attribution: '© OpenStreetMap'
+            }).addTo(map);
+
+            const popupContent = "<b>{{ restaurante['nombre'] }}</b><br>{{ restaurante['direccion'] }}";
+
+            L.marker(locationData).addTo(map)
+                .bindPopup(popupContent)
+                .openPopup();
+        } else {
+            console.error("❌ Ubicación no válida para el restaurante:", locationData);
+        }
+    });
+</script>
+
+{% endblock %}

@@ -1,0 +1,101 @@
+nombre_restaurante,direccion,descripcion,latitud,longitud,nombre_plato,descripcion_plato,precio
+Agustín-Teruel,Ronda Teresita Enríquez 87 Apt. 75 ,Ambiente familiar con platos caseros,43.261809,-2.925074,Ensaladilla Rusa,"Con patatas, atún y mayonesa",11.6
+"Alberola, Pedrero and Báez",Via Emilio Roca 74 Piso 9 ,Gastronomía innovadora con productos locales,37.989355,-1.133909,Jamón Ibérico,Jamón curado de cerdo ibérico,9.5
+"Alcántara, Aragón and Priego",Avenida Lorenzo Carballo 19,Experiencia gourmet con vistas inolvidables,39.569106,2.65972,Croquetas,Fritas con bechamel y jamón,19.13
+"Angulo, Arnaiz and Carlos",Plaza Emilio Caparrós 429,Especialistas en cocina de autor,39.473429,-0.373854,Tortilla Española,Huevos y patatas,22.99
+"Ayuso, Rodrigo and Villena",Via Rafael Pedro 31,Gastronomía innovadora con productos locales,41.377563,2.163428,Gazpacho,Sopa fría de tomate,15.0
+Badía and Sons,Calle de Carmina Roselló 72,Ambiente familiar con platos caseros,41.648629,-0.889112,Churros,Dulce frito con azúcar,12.52
+"Baena, Madrigal and Cózar",Cañada Anastasio Palma 74 Apt. 35 ,Un rincón acogedor con sabor tradicional,41.658308,-0.890713,Ensaladilla Rusa,"Con patatas, atún y mayonesa",19.16
+Barrio-Cuadrado,Via de Adriana Alfonso 82 Piso 6 ,Un rincón acogedor con sabor tradicional,39.475628,-0.377847,Tortilla Española,Huevos y patatas,8.0
+Bauzà-Manzanares,Paseo Micaela Vilalta 47 Piso 3 ,Gastronomía innovadora con productos locales,37.987973,-1.136271,Ensaladilla Rusa,"Con patatas, atún y mayonesa",15.2
+Berenguer LLC,Vial Glauco Blázquez 60 Piso 1 ,Fusión de sabores mediterráneos y modernos,36.713492,-4.420049,Ensaladilla Rusa,"Con patatas, atún y mayonesa",18.08
+"Blázquez, Llabrés and Gil",Calle de Nicodemo Bas 12,Fusión de sabores mediterráneos y modernos,39.474817,-6.366274,Jamón Ibérico,Jamón curado de cerdo ibérico,20.26
+Boada-Ibarra,Plaza de Roldán Sarmiento 3 Apt. 32 ,Alta cocina en un entorno moderno,37.979957,-1.125937,Paella,Arroz con mariscos o carne,23.38
+Buendía-Vila,Pasadizo de Alejo Colom 55 Apt. 70 ,Ambiente familiar con platos caseros,39.465905,-6.380314,Croquetas,Fritas con bechamel y jamón,15.61
+Cabo and Sons,Avenida de Edelmiro Olmedo 1 Puerta 4 ,Sabores únicos en el corazón de la ciudad,39.465102,-6.379875,Jamón Ibérico,Jamón curado de cerdo ibérico,23.18
+Cadenas-Sanjuan,Cañada de Dani Alarcón 311 Apt. 12 ,Tradición y calidad desde hace décadas,37.980386,-1.131765,Calamares,Rebozados y fritos,16.03
+Cano Inc,Cuesta de Chema Quintanilla 2 Apt. 35 ,Tradición y calidad desde hace décadas,39.461546,-0.378703,Paella,Arroz con mariscos o carne,13.54
+Carnero-Grande,Camino de Oriana Pérez 43,Ambiente familiar con platos caseros,40.426332,-3.708312,Gazpacho,Sopa fría de tomate,11.27
+"Carreras, Jódar and Amaya",Alameda de Artemio Pomares 27 Piso 2 ,Experiencia gourmet con vistas inolvidables,36.712585,-4.415549,Paella,Arroz con mariscos o carne,10.42
+"Carrillo, Cano and Cañizares",C. Lalo Valdés 13,Un viaje culinario por España,41.653699,-0.880479,Gazpacho,Sopa fría de tomate,19.88
+Cañizares-Robles,Camino de Chus Rivera 28 Piso 9 ,Ambiente familiar con platos caseros,39.483289,-6.37702,Gazpacho,Sopa fría de tomate,9.7
+Cerdán Group,Rambla de Miguel Cabañas 993,Gastronomía innovadora con productos locales,36.725631,-4.415962,Jamón Ibérico,Jamón curado de cerdo ibérico,19.5
+"Cobos, Cabo and Barrera",Paseo Cloe Villa 3 Apt. 83 ,Ambiente familiar con platos caseros,40.406928,-3.707304,Paella,Arroz con mariscos o carne,22.27
+"Criado, Llamas and Aguiló",Camino Florencio Benitez 4,Sabores únicos en el corazón de la ciudad,39.470586,-0.378009,Churros,Dulce frito con azúcar,20.79
+Cueto-Rebollo,Avenida de Isaías Portero 28,Gastronomía innovadora con productos locales,41.38151,2.177623,Fabada Asturiana,Plato tradicional con fabes,12.95
+Cámara-Marco,Urbanización Julio César Oller 3,Experiencia gourmet con vistas inolvidables,40.414479,-3.701735,Paella,Arroz con mariscos o carne,23.83
+"Diéguez, Iniesta and Coca",Pasaje de Lidia Patiño 155,Sabores únicos en el corazón de la ciudad,40.420527,-3.700404,Fabada Asturiana,Plato tradicional con fabes,22.03
+"Domingo, Dávila and Amador",Cuesta Efraín Simó 44 Apt. 13 ,Ambiente familiar con platos caseros,43.267858,-2.934597,Ensaladilla Rusa,"Con patatas, atún y mayonesa",24.27
+Dueñas-Barrios,Ronda de Amanda Ros 93,Gastronomía innovadora con productos locales,40.417832,-3.712699,Pulpo a la Gallega,Pulpo con pimentón y aceite,17.71
+Esparza-Jordá,Avenida Clemente Menéndez 20 Apt. 20 ,Un viaje culinario por España,39.469046,-0.378283,Tortilla Española,Huevos y patatas,21.9
+"Fabregat, Amaya and Piñol",Paseo Juanita Baró 67 Apt. 63 ,Un rincón acogedor con sabor tradicional,40.423858,-3.698258,Pulpo a la Gallega,Pulpo con pimentón y aceite,22.09
+Fajardo-Lamas,Ronda de Florentina Macías 2 Apt. 10 ,Experiencia gourmet con vistas inolvidables,37.382764,-5.981897,Jamón Ibérico,Jamón curado de cerdo ibérico,16.71
+Feijoo and Sons,Rambla Laura Lasa 99,Un rincón acogedor con sabor tradicional,41.65355,-0.889814,Pulpo a la Gallega,Pulpo con pimentón y aceite,11.82
+Fuente Ltd,C. Agapito Ordóñez 27,Un viaje culinario por España,37.38969,-5.9817,Paella,Arroz con mariscos o carne,23.37
+"Fuster, Barral and Vigil",Glorieta de Teo Tenorio 84,Tradición y calidad desde hace décadas,41.396499,2.17422,Paella,Arroz con mariscos o carne,13.45
+Fábregas Ltd,Calle Anabel Rey 77,Un viaje culinario por España,39.577641,2.657734,Churros,Dulce frito con azúcar,16.34
+"Gallo, Arnaiz and Artigas",Ronda Darío Pino 91,Fusión de sabores mediterráneos y modernos,43.253788,-2.938944,Jamón Ibérico,Jamón curado de cerdo ibérico,18.94
+Galán-Morán,Urbanización Luis Madrid 4,Sabores únicos en el corazón de la ciudad,39.46552,-6.364468,Calamares,Rebozados y fritos,18.34
+"Gibert, Villaverde and Valdés",Rambla Sabina Atienza 88,Fusión de sabores mediterráneos y modernos,41.643271,-0.892925,Ensaladilla Rusa,"Con patatas, atún y mayonesa",11.52
+"Gomis, Barral and Fiol",Callejón de Hipólito Monreal 32 Apt. 34 ,Tradición y calidad desde hace décadas,43.269108,-2.932047,Paella,Arroz con mariscos o carne,20.56
+González-Ballesteros,Vial de Nieves Castelló 5 Piso 5 ,Ambiente familiar con platos caseros,43.254646,-2.936702,Calamares,Rebozados y fritos,13.26
+Haro-Becerra,Rambla Blanca Verdugo 41,Sabores únicos en el corazón de la ciudad,39.575549,2.650137,Ensaladilla Rusa,"Con patatas, atún y mayonesa",9.58
+"Herranz, Cadenas and Galindo",Rambla Darío Calderon 98,Un rincón acogedor con sabor tradicional,37.380015,-5.981087,Ensaladilla Rusa,"Con patatas, atún y mayonesa",8.04
+Hoz Inc,Camino Otilia Vives 28 Piso 5 ,Un viaje culinario por España,39.560621,2.645656,Ensaladilla Rusa,"Con patatas, atún y mayonesa",12.55
+Huerta Inc,Avenida Espiridión Barco 27 Piso 2 ,Especialistas en cocina de autor,41.385913,2.167389,Calamares,Rebozados y fritos,9.61
+Huertas-Lucena,Paseo Valerio Prat 12 Puerta 9 ,Un rincón acogedor con sabor tradicional,39.466666,-0.376259,Churros,Dulce frito con azúcar,9.42
+Jara PLC,Cuesta de Adrián Galán 41 Piso 7 ,Fusión de sabores mediterráneos y modernos,41.380236,2.175666,Tortilla Española,Huevos y patatas,24.63
+"Jimenez, Lumbreras and Muro",Via de Encarnación Vera 1 Puerta 6 ,Especialistas en cocina de autor,43.263012,-2.942743,Croquetas,Fritas con bechamel y jamón,22.82
+Jiménez PLC,Camino de Felix Ropero 67 Piso 2 ,Fusión de sabores mediterráneos y modernos,39.474537,-6.363531,Fabada Asturiana,Plato tradicional con fabes,17.14
+Llanos LLC,Via de Azucena Cerro 38 Puerta 7 ,Ambiente familiar con platos caseros,39.574592,2.650877,Paella,Arroz con mariscos o carne,13.23
+Martorell Inc,Pasaje Reyes Alba 81 Piso 8 ,Un rincón acogedor con sabor tradicional,36.725916,-4.413316,Tortilla Española,Huevos y patatas,14.01
+Mate PLC,Pasadizo de Violeta Alberto 5,Fusión de sabores mediterráneos y modernos,37.992549,-1.118928,Fabada Asturiana,Plato tradicional con fabes,24.32
+Maza Group,Avenida de Ignacia Prado 9 Apt. 53 ,Sabores únicos en el corazón de la ciudad,41.386045,2.164134,Churros,Dulce frito con azúcar,24.91
+Mesa-Peña,Paseo Efraín Pavón 22,Ambiente familiar con platos caseros,41.640418,-0.886308,Croquetas,Fritas con bechamel y jamón,13.82
+Montenegro and Sons,Callejón Fortunato Capdevila 28 Puerta 9 ,Experiencia gourmet con vistas inolvidables,37.99011,-1.133624,Paella,Arroz con mariscos o carne,13.8
+Mosquera PLC,Avenida de Rolando Valero 84,Tradición y calidad desde hace décadas,37.988433,-1.130645,Paella,Arroz con mariscos o carne,11.85
+Narváez and Sons,Vial Manola Juliá 96,Experiencia gourmet con vistas inolvidables,39.474191,-6.364355,Fabada Asturiana,Plato tradicional con fabes,15.54
+Noguera Group,Glorieta de Poncio Clemente 82,Experiencia gourmet con vistas inolvidables,39.568222,2.650011,Croquetas,Fritas con bechamel y jamón,21.85
+"Nuñez, Vicens and Cordero",Pasadizo Lola Sevillano 67 Apt. 25 ,Un rincón acogedor con sabor tradicional,36.712896,-4.422556,Churros,Dulce frito con azúcar,20.73
+Oller-Rodriguez,Via de Adolfo Aragón 26 Apt. 23 ,Experiencia gourmet con vistas inolvidables,41.658603,-0.879218,Jamón Ibérico,Jamón curado de cerdo ibérico,16.26
+"Otero, Montalbán and Quevedo",Urbanización de Jessica Arteaga 76,Gastronomía innovadora con productos locales,41.391987,2.170758,Ensaladilla Rusa,"Con patatas, atún y mayonesa",14.94
+Palau-Linares,Vial Elvira Díaz 667,Fusión de sabores mediterráneos y modernos,39.465628,-0.379713,Ensaladilla Rusa,"Con patatas, atún y mayonesa",19.51
+Palau-Pedro,Paseo Julie Blázquez 630 Puerta 5 ,Fusión de sabores mediterráneos y modernos,41.384395,2.163672,Churros,Dulce frito con azúcar,13.84
+Pallarès-Morcillo,Vial de Fidela Garrido 48,Gastronomía innovadora con productos locales,40.418085,-3.704796,Paella,Arroz con mariscos o carne,13.27
+"Pedrosa, Pazos and Soler",C. Ofelia Castejón 30 Piso 7 ,Experiencia gourmet con vistas inolvidables,41.394886,2.162194,Croquetas,Fritas con bechamel y jamón,8.44
+"Pellicer, Rocamora and Sánchez",Acceso Esteban Cueto 7 Apt. 48 ,Fusión de sabores mediterráneos y modernos,43.265582,-2.932775,Tortilla Española,Huevos y patatas,13.53
+Peláez-Pinilla,Glorieta Andrés Peláez 74 Piso 7 ,Sabores únicos en el corazón de la ciudad,41.382565,2.159996,Tortilla Española,Huevos y patatas,18.21
+Perales-Carranza,C. Virginia Amo 2,Tradición y calidad desde hace décadas,43.2585,-2.930832,Jamón Ibérico,Jamón curado de cerdo ibérico,16.88
+Peñalver PLC,Rambla Saturnino Suarez 195,Un viaje culinario por España,39.477168,-0.379345,Fabada Asturiana,Plato tradicional con fabes,9.47
+Peñas-Llabrés,Camino de Eusebia Carretero 626,Tradición y calidad desde hace décadas,39.577436,2.654323,Gazpacho,Sopa fría de tomate,13.26
+Pinilla-Moles,Glorieta Juan Asenjo 91 Piso 6 ,Experiencia gourmet con vistas inolvidables,40.421874,-3.695898,Ensaladilla Rusa,"Con patatas, atún y mayonesa",21.97
+"Querol, Roig and Mayo",Cañada Clarisa Peralta 70 Apt. 76 ,Fusión de sabores mediterráneos y modernos,37.975354,-1.138197,Churros,Dulce frito con azúcar,13.72
+Quintanilla Group,Calle de Genoveva Blasco 887,Tradición y calidad desde hace décadas,39.479194,-0.381988,Croquetas,Fritas con bechamel y jamón,13.28
+"Ribera, Palomar and Redondo",Vial de Danilo Uriarte 61,Sabores únicos en el corazón de la ciudad,41.379328,2.168405,Paella,Arroz con mariscos o carne,10.64
+"Ribera, Serrano and Alberola",Pasadizo de Haroldo Salvà 9,Alta cocina en un entorno moderno,39.4665,-0.36777,Calamares,Rebozados y fritos,21.28
+Ribes-Vilar,Camino de Miguel Criado 48,Fusión de sabores mediterráneos y modernos,43.253518,-2.941964,Croquetas,Fritas con bechamel y jamón,22.29
+Riera-Cabo,Ronda de Jesús Méndez 13 Puerta 6 ,Especialistas en cocina de autor,39.566115,2.654627,Fabada Asturiana,Plato tradicional con fabes,15.4
+Rojas Inc,Pasadizo de Raquel Meléndez 703 Piso 4 ,Especialistas en cocina de autor,41.647627,-0.88793,Pulpo a la Gallega,Pulpo con pimentón y aceite,10.53
+"Royo, Falcón and Lobo",Plaza de Edelmira Cortes 74,Tradición y calidad desde hace décadas,36.718,-4.419171,Churros,Dulce frito con azúcar,10.56
+Sabater LLC,Cañada de Ciro Coello 60,Tradición y calidad desde hace décadas,37.97793,-1.137429,Churros,Dulce frito con azúcar,19.74
+"Sabater, Tomé and Alberola",Ronda Lupe Casado 96,Especialistas en cocina de autor,36.730319,-4.423892,Fabada Asturiana,Plato tradicional con fabes,20.69
+Salmerón PLC,Avenida Alberto Téllez 72 Puerta 4 ,Alta cocina en un entorno moderno,36.712114,-4.429417,Fabada Asturiana,Plato tradicional con fabes,18.47
+Sanjuan Inc,Vial de Dafne Solé 319,Experiencia gourmet con vistas inolvidables,37.988644,-1.130316,Fabada Asturiana,Plato tradicional con fabes,22.44
+"Seguí, Rodrigo and Vilaplana",C. Edelmira Velázquez 92 Piso 1 ,Gastronomía innovadora con productos locales,39.572571,2.641804,Fabada Asturiana,Plato tradicional con fabes,23.48
+"Solana, Román and Echeverría",Pasaje de Eloy Calvet 34,Experiencia gourmet con vistas inolvidables,41.648803,-0.887927,Churros,Dulce frito con azúcar,22.27
+Somoza PLC,Pasaje Virginia Navarrete 19,Especialistas en cocina de autor,39.564042,2.645869,Tortilla Española,Huevos y patatas,24.3
+"Sosa, Palmer and Peñalver",Paseo de Nereida Beltrán 769 Apt. 38 ,Alta cocina en un entorno moderno,37.985888,-1.129372,Fabada Asturiana,Plato tradicional con fabes,9.74
+"Suárez, Oliveras and Vilar",Calle de Rufina Bárcena 88 Piso 1 ,Un viaje culinario por España,41.377834,2.162384,Churros,Dulce frito con azúcar,23.9
+Sáez-Navarrete,Avenida María Belén Ropero 62,Fusión de sabores mediterráneos y modernos,39.573312,2.648693,Gazpacho,Sopa fría de tomate,14.69
+Sánchez-Perez,Urbanización Nazario Guzmán 868,Alta cocina en un entorno moderno,41.393797,2.165718,Croquetas,Fritas con bechamel y jamón,9.38
+Tejedor and Sons,C. de Nilo Murillo 15 Puerta 4 ,Ambiente familiar con platos caseros,39.467285,-6.36714,Croquetas,Fritas con bechamel y jamón,11.46
+Tello-Ramis,Calle Eleuterio Leal 2 Apt. 74 ,Experiencia gourmet con vistas inolvidables,37.985696,-1.122652,Tortilla Española,Huevos y patatas,14.84
+"Tenorio, Espinosa and Abascal",Urbanización Samuel Grande 532,Gastronomía innovadora con productos locales,37.98703,-1.126423,Paella,Arroz con mariscos o carne,13.65
+"Tomas, Azorin and Patiño",Rambla de Sosimo Falcó 123 Puerta 6 ,Tradición y calidad desde hace décadas,39.468002,-6.362979,Jamón Ibérico,Jamón curado de cerdo ibérico,17.24
+Torrens-Riera,Via de Samuel Aguirre 88 Apt. 94 ,Un viaje culinario por España,39.571426,2.64227,Churros,Dulce frito con azúcar,19.08
+Torrent PLC,Calle Miriam Ordóñez 62 Apt. 14 ,Sabores únicos en el corazón de la ciudad,39.477232,-6.372316,Ensaladilla Rusa,"Con patatas, atún y mayonesa",12.14
+Trujillo-Bayón,Pasadizo Febe Pujol 7 Piso 5 ,Especialistas en cocina de autor,41.65823,-0.884405,Ensaladilla Rusa,"Con patatas, atún y mayonesa",11.73
+Villalobos Group,Pasaje Noemí Busquets 355,Un viaje culinario por España,39.466096,-6.362654,Pulpo a la Gallega,Pulpo con pimentón y aceite,11.19
+"Villalobos, Quero and Carbajo",Vial de Alex Llabrés 57 Piso 0 ,Gastronomía innovadora con productos locales,39.560962,2.649671,Ensaladilla Rusa,"Con patatas, atún y mayonesa",13.23
+"Yuste, Bilbao and Olivares",Vial Lisandro Berrocal 87,Tradición y calidad desde hace décadas,36.72504,-4.41994,Churros,Dulce frito con azúcar,8.18
+"Zabaleta, Oliveras and Gordillo",Alameda Amor Beltrán 46,Un viaje culinario por España,41.38224,2.172448,Gazpacho,Sopa fría de tomate,24.45

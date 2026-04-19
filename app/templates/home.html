@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div style="display: flex; width: 100%; align-items: flex-start;">
+    <img src="{{ url_for('static', filename='assets/portada.jpg') }}" alt="Imagen de portada" style="width: 33.33%; height: auto; padding-right: 20px;">
+    <div style="width: 66.66%; display: flex; flex-direction: column; gap: 15px;">
+        <div style="margin-bottom: 15px;">
+            <!-- Formulario de búsqueda con el estilo del primer código -->
+            <form action="{{ url_for('buscar_restaurantes') }}" method="get" onsubmit="return prepareLocation()">
+                <div>
+                <h1>Busca lo que se te antoje</h1>
+                </div>
+                <div>
+                    <input type="text" name="query" placeholder="Buscar por plato o restaurante" style="padding: 10px; font-size: 1.2em; border: 1px solid #ccc; border-radius: 5px; width: 100%;margin-top: 15px;">
+                </div>
+                <div>
+                    <input type="text" id="municipio" name="municipio" placeholder="Escribe un municipio..." style="padding: 10px; font-size: 1.2em; border: 1px solid #ccc; border-radius: 5px; width: 100%;margin-top: 15px;">
+                    <div id="suggestions"></div>
+                </div>
+                <input type="hidden" name="user_location" id="user_location">
+                <button type="submit" style="padding: 10px; font-size: 1.2em; background-color: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer; width: 100%;margin-top: 15px;">
+                    Buscar
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
